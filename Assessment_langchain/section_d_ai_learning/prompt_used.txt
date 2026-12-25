@@ -1,0 +1,4 @@
+SECTION D — DELIVERABLE 1: EXACT PROMPT GIVEN TO THE AI TOOL
+
+Prompt:
+"Write a Python 3 program that implements a LangChain ConversationChain with ConversationBufferMemory for a food delivery order-tracking assistant. Store simulated order statuses in a local Python dictionary mapping order IDs like '#101', '#102', '#103', and '#104' to status strings such as 'Preparing', 'Out for delivery', and 'Delivered'. Let the user ask for order status in a terminal input loop so follow-up questions like 'What about order #102?' work in context without re-asking what they want. Exit cleanly when the user types 'quit' and print a summary showing how many unique order IDs were queried during the session."

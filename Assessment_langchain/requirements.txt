@@ -1,0 +1,11 @@
+scikit-learn
+joblib
+numpy
+pandas
+flask
+streamlit
+openai
+langchain
+langchain-core
+langchain-classic
+langchain-google-genai

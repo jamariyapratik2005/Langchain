@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Paneer Tikka Masala",
+    "cuisine": "North Indian",
+    "price": 280,
+    "veg": true
+  },
+  {
+    "name": "Dal Makhani & Butter Naan Combo",
+    "cuisine": "North Indian",
+    "price": 240,
+    "veg": true
+  },
+  {
+    "name": "Butter Chicken Bowl",
+    "cuisine": "North Indian",
+    "price": 320,
+    "veg": false
+  },
+  {
+    "name": "Masala Dosa with Filter Coffee",
+    "cuisine": "South Indian",
+    "price": 170,
+    "veg": true
+  },
+  {
+    "name": "Chettinad Chicken Curry & Parotta",
+    "cuisine": "South Indian",
+    "price": 310,
+    "veg": false
+  },
+  {
+    "name": "Margherita Wood-Fired Pizza",
+    "cuisine": "Italian",
+    "price": 290,
+    "veg": true
+  },
+  {
+    "name": "Penne Arrabbiata Pasta",
+    "cuisine": "Italian",
+    "price": 260,
+    "veg": true
+  },
+  {
+    "name": "Grilled Chicken Alfredo Pasta",
+    "cuisine": "Italian",
+    "price": 340,
+    "veg": false
+  },
+  {
+    "name": "Veg Hakka Noodles & Manchurian",
+    "cuisine": "Chinese",
+    "price": 220,
+    "veg": true
+  },
+  {
+    "name": "Schezwan Chilli Chicken Rice Bowl",
+    "cuisine": "Chinese",
+    "price": 295,
+    "veg": false
+  },
+  {
+    "name": "Kathiyawadi Undhiyu & Puri Thali",
+    "cuisine": "Gujarati",
+    "price": 250,
+    "veg": true
+  },
+  {
+    "name": "Avocado Quinoa Burrito Bowl",
+    "cuisine": "Mexican",
+    "price": 310,
+    "veg": true
+  }
+]

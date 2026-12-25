@@ -1,0 +1,6 @@
+SECTION D — DELIVERABLE 3: EXPLANATION OF CHANGES (4 LINES)
+
+1. Replaced the non-existent `ConversationalChain` import with `ConversationChain` (plus a `langchain_classic` fallback) so the script actually runs without raising an `ImportError`.
+2. Aligned `ConversationBufferMemory(memory_key="history")` with `{history}` in `PromptTemplate` because the AI's mismatch (`chat_history` missing from the prompt) caused a `ValueError` and prevented follow-up turns like *"What about order #102?"* from seeing prior context.
+3. Replaced unsafe `split()[0]` and direct `ORDER_STATUS[order_id]` indexing with regex extraction (`r"#\d+"`) and `.get()` lookups so messages without an ID or unknown IDs like `#999` never crash with `IndexError` or `KeyError`.
+4. Added `.strip().lower()` checks on CLI input and empty-message validation so `' Quit '` exits cleanly and accurately prints the unique order ID count.
