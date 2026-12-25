@@ -1,0 +1,6 @@
+google-genai
+langchain
+langchain-core
+langchain-google-genai
+pandas
+jupyter

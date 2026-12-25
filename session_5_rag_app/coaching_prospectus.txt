@@ -1,0 +1,25 @@
+Pragati Tech & Coaching Academy — Official Prospectus (2026–2027)
+
+1. About Our Campus and Enrolment
+Pragati Tech & Coaching Academy operates at Navrangpura Square in Ahmedabad and trains college students and working beginners in practical software and data careers. Our campus features 4 air-conditioned computer labs with 28 workstations each, high-speed fibre internet, and a quiet reading lounge open from 7:00 AM to 9:00 PM. New admissions require a completed registration form, one passport photograph, and a one-time non-refundable registration fee of Rs 1,800 payable via UPI or bank transfer.
+
+2. Python & SQL Foundation Course
+Our flagship beginner track, Python & SQL Foundation, runs for 10 weeks and covers core Python syntax, data structures, relational database design, and analytical SQL queries. The total tuition fee for this course is Rs 14,500 when paid upfront, or Rs 5,200 per month under the 3-month instalment option. Every enrolled student completes 4 graded mini-projects and receives a printed lab workbook along with GitHub portfolio review sessions.
+
+3. Data Analytics Bootcamp
+The Data Analytics Bootcamp is a 16-week career track covering Pandas, NumPy, Excel automation, Power BI dashboards, and business statistics. The tuition fee is Rs 28,000 for lump-sum payment, or four monthly instalments of Rs 7,400 due on the 5th of each month. Students who score at least 85 percent across all three capstone projects earn our Honours Analyst certificate and priority mock interview slots with industry mentors.
+
+4. Applied GenAI & LangChain Track
+Our Applied GenAI & LangChain track lasts 14 weeks and teaches prompt engineering, local embeddings, ChromaDB vector stores, retrieval-augmented generation, and tool-calling agents. The full course fee is Rs 32,500, and early-bird applicants registering at least 15 days before batch commencement receive a flat Rs 2,500 discount. Participants build and deploy 3 end-to-end portfolio applications using Python and Streamlit on their own laptops.
+
+5. Batch Timings and Schedule Rules
+Classes run in three structured batches so learners can balance college lectures or office hours comfortably. The Morning Batch meets Monday to Friday from 7:30 AM to 9:30 AM, the Afternoon Batch runs Monday to Friday from 2:00 PM to 4:00 PM, and the Evening Batch runs Monday to Saturday from 6:30 PM to 8:30 PM. Each classroom batch is strictly limited to 24 learners, and biometric attendance closes 12 minutes after the scheduled start time.
+
+6. Sibling and Multi-Month Discounts
+Families enrolling more than one learner receive a 10 percent tuition discount whenever 1 or more siblings are concurrently enrolled at Pragati Tech & Coaching Academy. Learners who pay for 3 or more months upfront qualify for an extra 5 percent tuition rebate. Both discounts combine additively up to a maximum of 15 percent and are applied once to the gross tuition amount before issuing the final GST receipt.
+
+7. Attendance, Tests, and Doubt Clinics
+All learners must maintain a minimum attendance rate of 80 percent in each calendar month to stay eligible for placement assistance and mock interviews. Bi-weekly practical coding tests of 50 marks are held every alternate Saturday from 4:15 PM to 5:30 PM. Dedicated faculty doubt-clearing clinics run every Wednesday from 5:00 PM to 6:15 PM in Lab 3, and students may book up to 2 private 20-minute mentor sessions per week at the reception desk.
+
+8. Withdrawal and Fee Refund Policy
+Students wishing to withdraw must submit a signed withdrawal form along with their original fee receipt at the administration counter. Withdrawals requested within 10 calendar days of the batch start date receive an 80 percent refund of tuition fees after deducting the Rs 1,800 registration charge. Requests filed between day 11 and day 21 qualify for a 45 percent tuition refund. No refunds are issued after 21 calendar days from batch start, and approved refunds are transferred strictly by NEFT within 14 working days.
